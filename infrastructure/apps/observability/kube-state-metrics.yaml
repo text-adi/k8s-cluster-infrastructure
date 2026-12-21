@@ -1,0 +1,25 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: kube-state-metrics
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: 'https://github.com/text-adi/k8s-cluster-infrastructure.git'
+    targetRevision: dev
+    path: infrastructure/charts/kube-state-metrics
+    helm:
+      releaseName: kube-state-metrics
+  destination:
+    server: 'https://kubernetes.default.svc'
+    namespace: kube-state-metrics
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - ServerSideApply=true
+      - CreateNamespace=true
+      - ApplyOutOfSyncOnly=true
+      - PruneLast=true

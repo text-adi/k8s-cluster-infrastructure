@@ -1,7 +1,7 @@
 ---
 victoria-metrics-operator:
   crds:
-    enabled: false
+    enabled: true
 
   replicaCount: 1
 

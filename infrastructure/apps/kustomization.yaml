@@ -4,10 +4,12 @@ kind: Kustomization
 resources:
   - root-application.yaml
 
+  - platform-core/
+  - platform-networking/
+
+  - observability
 #  - projects/apps.yaml
 
 #  - csi-driver/
 #  - logging/
 #  - observability/
-  - platform-core/
-  - platform-networking/
