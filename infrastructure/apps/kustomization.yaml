@@ -8,8 +8,9 @@ resources:
   - platform-networking/
 
   - observability/
+  - csi-driver/
+
 #  - projects/apps.yaml
 
-#  - csi-driver/
 #  - logging/
 #  - observability/

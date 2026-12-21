@@ -15,7 +15,7 @@ spec:
       releaseName: grafana-operator
   destination:
     server: 'https://kubernetes.default.svc'
-    namespace: grafana-operator
+    namespace: grafana
   syncPolicy:
     automated:
       prune: true
@@ -23,5 +23,4 @@ spec:
     syncOptions:
       - ServerSideApply=true
       - CreateNamespace=true
-      - ApplyOutOfSyncOnly=true
       - PruneLast=true

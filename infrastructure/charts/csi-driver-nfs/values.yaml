@@ -1,7 +1,7 @@
 ---
 csi-driver-nfs:
   controller:
-    replicas: 2
+    replicas: 1
     affinity:
       podAntiAffinity:
         requiredDuringSchedulingIgnoredDuringExecution:
@@ -10,20 +10,20 @@ csi-driver-nfs:
               matchLabels:
                 app: csi-nfs-controller
   storageClasses:
-    - name: nfs-delete
+    - name: nfs-hdd-delete
       annotations:
         storageclass.kubernetes.io/is-default-class: "true"
       parameters:
         server: 10.0.43.104
-        share: /mnt/data
+        share: /mnt/data_hdd
       reclaimPolicy: Delete
       volumeBindingMode: Immediate
       mountOptions:
         - nfsvers=4.1
-    - name: nfs-retain
+    - name: nfs-hdd-retain
       parameters:
         server: 10.0.43.104
-        share: /mnt/data
+        share: /mnt/data_hdd
       reclaimPolicy: Retain
       volumeBindingMode: Immediate
       mountOptions:
