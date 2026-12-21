@@ -17,10 +17,8 @@ spec:
   ignoreDifferences:
     - group: operator.victoriametrics.com
       kind: VMServiceScrape
-      jsonPointers:
-        - /metadata/annotations
-        - /metadata/labels
-        - /spec
+      managedFieldsManagers:
+        - victoria-metrics-operator
   syncPolicy:
     automated:
       prune: true
