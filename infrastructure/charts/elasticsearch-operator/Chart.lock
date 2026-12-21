@@ -1,9 +1,0 @@
-dependencies:
-- name: eck-operator
-  repository: https://helm.elastic.co
-  version: 3.5.0
-- name: eck-operator-crds
-  repository: https://helm.elastic.co
-  version: 3.5.0
-digest: sha256:f883e3dfca6351568d3048dc389fc26fd30873241e3d673d93aa11d3179ee225
-generated: "2026-11-04T14:32:29.69028064+02:00"
