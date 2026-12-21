@@ -3,5 +3,5 @@ kind: Kustomization
 
 resources:
   - grafana.yaml
-  - datasource/vm-single.yaml
-  - dashboard
+#  - datasource/vm-single.yaml
+#  - dashboard
