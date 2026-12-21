@@ -14,6 +14,9 @@ spec:
   destination:
     server: 'https://kubernetes.default.svc'
     namespace: monitoring
+  ignoreDifferences:
+    - group: operator.victoriametrics.com
+      kind: VMServiceScrape
   syncPolicy:
     automated:
       prune: true
@@ -23,3 +26,4 @@ spec:
       - CreateNamespace=true
       - ApplyOutOfSyncOnly=true
       - PruneLast=true
+      - RespectIgnoreDifferences=true
