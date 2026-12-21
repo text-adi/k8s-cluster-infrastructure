@@ -1,0 +1,9 @@
+dependencies:
+- name: victoria-metrics-operator
+  repository: https://victoriametrics.github.io/helm-charts/
+  version: 0.67.3
+- name: victoria-metrics-operator-crds
+  repository: https://victoriametrics.github.io/helm-charts/
+  version: 0.14.0
+digest: sha256:6972d9291d464c99bd510e2da11948b8d3a638890bab3f9460a8fd926b38c719
+generated: "2026-12-21T22:51:33.805909697+02:00"

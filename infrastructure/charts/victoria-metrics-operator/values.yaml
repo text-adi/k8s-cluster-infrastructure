@@ -4,7 +4,9 @@ victoria-metrics-operator:
     enabled: true
 
   replicaCount: 1
-
+  env:
+    - name: VM_PROMETHEUSCONVERTERADDARGOCDIGNOREANNOTATIONS
+      value: "true"
   resources:
     requests:
       cpu: 80m

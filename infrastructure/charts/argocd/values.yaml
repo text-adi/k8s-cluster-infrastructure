@@ -16,7 +16,6 @@ argo-cd:
   configs:
     cm:
       timeout.reconciliation: 30s
-      application.resourceTrackingMethod: annotation
       resource.exclusions: |
         - apiGroups:
             - kyverno.io
