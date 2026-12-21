@@ -13,7 +13,7 @@ spec:
       releaseName: prometheus-operator-crds
   destination:
     server: 'https://kubernetes.default.svc'
-    namespace: prometheus-operator-crds
+    namespace: monitoring
   syncPolicy:
     automated:
       prune: true

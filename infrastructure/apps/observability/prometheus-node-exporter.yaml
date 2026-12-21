@@ -13,7 +13,7 @@ spec:
       releaseName: prometheus-node-exporter
   destination:
     server: 'https://kubernetes.default.svc'
-    namespace: prometheus-node-exporter
+    namespace: monitoring
   syncPolicy:
     automated:
       prune: true

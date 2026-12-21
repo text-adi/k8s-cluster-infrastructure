@@ -13,7 +13,7 @@ spec:
       releaseName: victoria-metrics-operator
   destination:
     server: 'https://kubernetes.default.svc'
-    namespace: victoria-metrics-operator
+    namespace: monitoring
   syncPolicy:
     automated:
       prune: true

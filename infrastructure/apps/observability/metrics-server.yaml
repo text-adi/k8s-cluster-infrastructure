@@ -13,7 +13,7 @@ spec:
       releaseName: metrics-server
   destination:
     server: 'https://kubernetes.default.svc'
-    namespace: metrics-server
+    namespace: monitoring
   syncPolicy:
     automated:
       prune: true

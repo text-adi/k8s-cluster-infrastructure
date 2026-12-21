@@ -13,7 +13,7 @@ spec:
       releaseName: kube-state-metrics
   destination:
     server: 'https://kubernetes.default.svc'
-    namespace: kube-state-metrics
+    namespace: monitoring
   syncPolicy:
     automated:
       prune: true
