@@ -10,7 +10,7 @@ networkPolicy: &networkPolicyDefaults
 metrics: &metricsDefaults
   enabled: true
   serviceMonitor:
-    enabled: true
+    enabled: false
 
 argo-cd:
   configs:
