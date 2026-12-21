@@ -1,0 +1,49 @@
+apiVersion: argoproj.io/v1alpha1
+kind: ApplicationSet
+metadata:
+  name: monitoring-components
+  namespace: argocd
+spec:
+  goTemplate: true
+  goTemplateOptions: ["missingkey=error"]
+  generators:
+    - list:
+        elements:
+          - app: prometheus-operator-crds
+          - app: victoria-metrics-operator
+          - app: metrics-server
+          - app: kube-state-metrics
+          - app: prometheus-node-exporter
+  template:
+    metadata:
+      name: '{{.app}}'
+      namespace: argocd
+    spec:
+      project: default
+      source:
+        repoURL: 'https://github.com/text-adi/k8s-cluster-infrastructure.git'
+        targetRevision: dev
+        path: 'infrastructure/charts/{{.app}}'
+        helm:
+          releaseName: '{{.app}}'
+          valueFiles:
+            - values.yaml
+      destination:
+        server: 'https://kubernetes.default.svc'
+        namespace: monitoring
+      syncPolicy:
+        automated:
+          prune: true
+          selfHeal: true
+        retry:
+          limit: 10
+          backoff:
+            duration: 10s
+            factor: 2
+            maxDuration: 3m
+        syncOptions:
+          - ServerSideApply=true
+          - CreateNamespace=true
+          - ApplyOutOfSyncOnly=true
+          - PruneLast=true
+          - SkipDryRunOnMissingResource=true

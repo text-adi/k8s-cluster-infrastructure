@@ -4,7 +4,7 @@ metadata:
   name: kyverno
   namespace: argocd
 spec:
-  project: infrastructure
+  project: default
   sources:
     - repoURL: 'https://github.com/text-adi/k8s-cluster-infrastructure.git'
       targetRevision: dev

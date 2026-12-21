@@ -3,12 +3,10 @@ kind: Application
 metadata:
   name: grafana-operator
   namespace: argocd
-  annotations:
-    argocd.argoproj.io/sync-wave: "-1"
-  finalizers:
-    - resources-finalizer.argocd.argoproj.io
+
+
 spec:
-  project: infrastructure
+  project: default
   source:
     repoURL: 'https://github.com/text-adi/k8s-cluster-infrastructure.git'
     targetRevision: dev

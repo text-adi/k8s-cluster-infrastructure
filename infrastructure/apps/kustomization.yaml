@@ -3,35 +3,11 @@ kind: Kustomization
 
 resources:
   - root-application.yaml
-  - projects/infrastructure.yaml
-  - projects/apps.yaml
 
-  - platform-core/argocd-self.yaml
-  - platform-core/priority-classes.yaml
-  - platform-core/vpa.yaml
+#  - projects/apps.yaml
 
-  - platform-security/vault.yaml
-  - platform-security/vault-secrets-operator.yaml
-  #  - platform-security/cert-manager.yaml
-
-  - platform-networking/envoy-gateway-crds.yaml
-  - platform-networking/envoy-gateway.yaml
-  - platform-networking/tailscale-operator.yaml
-
-  - observability/metrics-server.yaml
-  - observability/kube-state-metrics.yaml
-  - observability/prometheus-node-exporter.yaml
-  - observability/prometheus-operator-crds.yaml
-  - observability/victoria-metrics-operator.yaml
-  - observability/victoria-metrics-stack.yaml
-  - observability/grafana-operator.yaml
-  - observability/grafana.yaml
-
-  - logging/elasticsearch.yaml
-  - logging/elasticsearch-operator.yaml
-  - logging/vector.yaml
-
-  - csi-driver/nfs.yaml
-  - keda.yaml
-  - kyverno.yaml
-  - ingress-traefik.yaml
+#  - csi-driver/
+#  - logging/
+#  - observability/
+  - platform-core/
+  - platform-networking/

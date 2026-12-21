@@ -5,7 +5,7 @@ pdbDefaults: &pdbDefaults
   unhealthyPodEvictionPolicy: AlwaysAllow
 
 networkPolicy: &networkPolicyDefaults
-  create: true
+  create: false
 
 metrics: &metricsDefaults
   enabled: true
@@ -32,10 +32,9 @@ argo-cd:
             - "*"
 
   controller:
-    pdb: *pdbDefaults
     networkPolicy: *networkPolicyDefaults
     dynamicClusterDistribution: true
-    replicas: 2
+    replicas: 1
     metrics: *metricsDefaults
     topologySpreadConstraints:
       - maxSkew: 1
@@ -52,6 +51,7 @@ argo-cd:
             app.kubernetes.io/name: argocd-application-controller
 
   dex:
+    enabled: false
     networkPolicy: *networkPolicyDefaults
 
   redis:
@@ -63,7 +63,7 @@ argo-cd:
   server:
     pdb: *pdbDefaults
     networkPolicy: *networkPolicyDefaults
-    replicas: 2
+    replicas: 1
     metrics: *metricsDefaults
     topologySpreadConstraints:
       - maxSkew: 1
@@ -82,7 +82,7 @@ argo-cd:
   repoServer:
     pdb: *pdbDefaults
     networkPolicy: *networkPolicyDefaults
-    replicas: 2
+    replicas: 1
     metrics: *metricsDefaults
     topologySpreadConstraints:
       - maxSkew: 1
@@ -101,7 +101,7 @@ argo-cd:
   applicationSet:
     pdb: *pdbDefaults
     networkPolicy: *networkPolicyDefaults
-    replicas: 2
+    replicas: 1
     metrics: *metricsDefaults
     topologySpreadConstraints:
       - maxSkew: 1
@@ -120,5 +120,6 @@ argo-cd:
 
   notifications:
     networkPolicy: *networkPolicyDefaults
+    enabled: false
     metrics: *metricsDefaults
 

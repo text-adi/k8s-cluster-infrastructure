@@ -11,3 +11,7 @@ helmCharts:
     namespace: argocd
     includeCRDs: true
 
+resources:
+  - namespace.yaml
+#  - ../../infrastructure/apps/
+
