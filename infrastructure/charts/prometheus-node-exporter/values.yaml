@@ -6,6 +6,6 @@ prometheus-node-exporter:
     - operator: "Exists"
   priorityClassName: "platform-critical"
 
-  prometheus:
-    monitor:
-      enabled: true
+#  prometheus:
+#    monitor:
+#      enabled: false
