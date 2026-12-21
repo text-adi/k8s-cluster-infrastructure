@@ -15,7 +15,8 @@ metrics: &metricsDefaults
 argo-cd:
   configs:
     cm:
-      timeout.reconciliation: 15s
+      timeout.reconciliation: 30s
+      application.resourceTrackingMethod: annotation
       resource.exclusions: |
         - apiGroups:
             - kyverno.io
@@ -30,7 +31,6 @@ argo-cd:
             - UpdateRequest
           clusters:
             - "*"
-
   controller:
     networkPolicy: *networkPolicyDefaults
     dynamicClusterDistribution: true
