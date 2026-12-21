@@ -11,3 +11,4 @@ resources:
   - victoria-metrics-operator.yaml
   - grafana-operator.yaml
   - grafana.yaml
+  - victoria-metrics-stack.yaml
