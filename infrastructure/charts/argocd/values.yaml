@@ -68,7 +68,8 @@ argo-cd:
       annotations:
         tailscale.com/proxy-group: ingress-ha
       ingressClassName: tailscale
-
+      hostname: argocd.pleco-blenny.ts.net
+      tls: true
 
     topologySpreadConstraints:
       - maxSkew: 1
