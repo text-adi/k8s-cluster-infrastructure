@@ -16,4 +16,4 @@ spec:
       httpMethod: POST # Рекомендується для VictoriaMetrics для оптимізації важких запитів
     name: 'vm-single-datasource'
     type: prometheus
-    url: 'http://vmsingle-victoria-storage.monitoring.svc.cluster.local:8428'
+    url: 'http://vmsingle-victoria-storage.monitoring:8428'
