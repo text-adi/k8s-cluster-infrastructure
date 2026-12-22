@@ -23,8 +23,8 @@ kube-state-metrics:
 #      matchLabelKeys:
 #        - pod-template-hash
 
-#  prometheus:
-#    monitor:
-#      enabled: false
-#      http:
-#        honorLabels: true
+  prometheus:
+    monitor:
+      enabled: false
+      http:
+        honorLabels: true
