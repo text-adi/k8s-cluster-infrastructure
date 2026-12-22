@@ -7,7 +7,7 @@ spec:
   priorityClassName: "platform-critical"
   statefulMode: true
   remoteWrite:
-    - url: "http://vmsingle-victoria-storage.monitoring.svc.cluster.local:8428/api/v1/write"
+    - url: "http://vmsingle-victoria-storage.monitoring:8428/api/v1/write"
 #    # Приклад, для lens, щоб можна було бачити графіки CPU, memory, network, disk для pod/workload, якщо storage знаходить за межами cluster
 #    - url: "http://vmsingle-victoria-storage:8428/api/v1/write"
 #      inlineUrlRelabelConfig:
