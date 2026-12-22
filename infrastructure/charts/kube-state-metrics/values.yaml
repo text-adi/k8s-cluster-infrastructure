@@ -25,6 +25,6 @@ kube-state-metrics:
 
   prometheus:
     monitor:
-      enabled: false
+      enabled: true
       http:
         honorLabels: true
