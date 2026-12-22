@@ -15,7 +15,6 @@ metrics: &metricsDefaults
 argo-cd:
   configs:
     cm:
-      timeout.reconciliation: 30s
       resource.exclusions: |
         - apiGroups:
             - kyverno.io
