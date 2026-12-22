@@ -68,10 +68,7 @@ argo-cd:
       annotations:
         tailscale.com/proxy-group: ingress-ha
       ingressClassName: tailscale
-      extraTls:
-        - hosts:
-            - argo-cd
-      hostname: argo-cd
+
 
     topologySpreadConstraints:
       - maxSkew: 1
