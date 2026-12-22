@@ -7,7 +7,7 @@ metrics-server:
   metrics:
     enabled: true
   serviceMonitor:
-    enabled: false
+    enabled: true
 
   replicas: 1
   priorityClassName: "platform-critical"
