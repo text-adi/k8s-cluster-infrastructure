@@ -11,3 +11,6 @@ updates:
       - "/infrastructure/charts/*"
     schedule:
       interval: "daily"
+    ignore:
+      - dependency-name: "kyverno"
+      - dependency-name: "vault"
