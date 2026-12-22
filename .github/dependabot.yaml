@@ -6,6 +6,25 @@
 version: 2
 updates:
   - package-ecosystem: helm
-    directory: "/"
+    directories:
+      - "/infrastructure/charts/argocd"
+      - "/infrastructure/charts/cert-manager"
+      - "/infrastructure/charts/csi-driver-nfs"
+      - "/infrastructure/charts/envoy-gateway"
+      - "/infrastructure/charts/envoy-gateway-crds"
+      - "/infrastructure/charts/grafana-operator"
+      - "/infrastructure/charts/ingress-controller-traefik"
+      - "/infrastructure/charts/keda"
+      - "/infrastructure/charts/kube-state-metrics"
+      - "/infrastructure/charts/kyverno"
+      - "/infrastructure/charts/metrics-server"
+      - "/infrastructure/charts/prometheus-node-exporter"
+      - "/infrastructure/charts/prometheus-operator-crds"
+      - "/infrastructure/charts/tailscale-operator"
+      - "/infrastructure/charts/vault"
+      - "/infrastructure/charts/vault-secrets-operator"
+      - "/infrastructure/charts/vector"
+      - "/infrastructure/charts/vertical-pod-autoscaler"
+      - "/infrastructure/charts/victoria-metrics-operator"
     schedule:
       interval: "daily"
