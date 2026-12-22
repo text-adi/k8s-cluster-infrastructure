@@ -10,5 +10,5 @@ description: Wrapper chart to deploy upstream Envoy Gateway CRDs via Argo CD
 version: 0.1.0
 dependencies:
   - name: gateway-crds-helm
-    version: v1.5.9
+    version: v1.11.0-rc.0
     repository: oci://docker.io/envoyproxy
