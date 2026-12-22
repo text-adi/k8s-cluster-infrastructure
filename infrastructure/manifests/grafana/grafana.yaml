@@ -17,6 +17,8 @@ spec:
         tailscale.com/proxy-group: ingress-ha
   deployment:
     spec:
+      strategy:
+        type: Recreate
       template:
         spec:
           securityContext:
