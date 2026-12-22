@@ -1,0 +1,6 @@
+dependencies:
+- name: csi-driver-nfs
+  repository: https://raw.githubusercontent.com/kubernetes-csi/csi-driver-nfs/master/charts
+  version: 4.13.6
+digest: sha256:1e627a75a618c562edcde75be30b37a445430838d5fd6aa87b6f097642848fbd
+generated: "2026-12-22T14:31:18.743135188+02:00"

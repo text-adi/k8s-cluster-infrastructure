@@ -1,0 +1,6 @@
+dependencies:
+- name: grafana-operator
+  repository: https://grafana.github.io/helm-charts
+  version: 5.26.0
+digest: sha256:2d3daf1ba3f926766c815cc3b338cd11ba075cb89f37e778136df123309a7189
+generated: "2026-12-22T14:30:31.803442886+02:00"

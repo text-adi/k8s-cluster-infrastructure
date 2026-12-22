@@ -1,0 +1,6 @@
+dependencies:
+- name: vertical-pod-autoscaler
+  repository: https://kubernetes.github.io/autoscaler
+  version: 0.13.0
+digest: sha256:62fb78925c2b25b1feb9daa5964dc585e77d5c98a34998ee31447e1545d3eb67
+generated: "2026-12-22T14:30:18.468973342+02:00"
