@@ -63,6 +63,14 @@ argo-cd:
     networkPolicy: *networkPolicyDefaults
     replicas: 1
     metrics: *metricsDefaults
+    ingress:
+      enabled: true
+      annotations:
+        tailscale.com/proxy-group: ingress-ha
+      ingressClassName: tailscale
+      tls: argo-cd
+      hostname: argo-cd
+
     topologySpreadConstraints:
       - maxSkew: 1
         topologyKey: topology.kubernetes.io/zone
