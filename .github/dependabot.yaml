@@ -6,6 +6,6 @@
 version: 2
 updates:
   - package-ecosystem: helm
-    directory: "infrastructure/charts/*"
+    directory: "/"
     schedule:
       interval: "daily"
