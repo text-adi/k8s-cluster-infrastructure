@@ -9,6 +9,7 @@ resources:
 
   - observability/
   - csi-driver/
+  - security/
 
 #  - projects/apps.yaml
 

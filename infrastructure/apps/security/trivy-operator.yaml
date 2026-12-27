@@ -1,0 +1,25 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: trivy-operator
+  namespace: argocd
+spec:
+  project: default
+  sources:
+    - repoURL: 'https://github.com/text-adi/k8s-cluster-infrastructure.git'
+      targetRevision: dev
+      path: infrastructure/charts/trivy-operator
+      helm:
+        releaseName: trivy-operator
+  destination:
+    server: 'https://kubernetes.default.svc'
+    namespace: trivy-operator
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - ServerSideApply=true
+      - CreateNamespace=true
+      - ApplyOutOfSyncOnly=true
+      - PruneLast=true
