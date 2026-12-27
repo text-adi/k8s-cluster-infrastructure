@@ -1,2 +1,4 @@
 ---
-trivy-operator: {}
+trivy-operator:
+  operator:
+    replicas: 0
