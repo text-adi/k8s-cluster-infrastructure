@@ -1,4 +1,15 @@
 ---
 trivy-operator:
   operator:
-    replicas: 0
+    replicas: 1
+    scanJobsConcurrentLimit: 1
+    scanJobTimeout: 30m
+  trivyOperator:
+    scanJobCustomVolumes:
+      - name: trivy-cache
+        emptyDir:
+          medium: Memory
+          sizeLimit: 3Gi
+    scanJobCustomVolumesMount:
+      - name: trivy-cache
+        mountPath: /tmp/trivy/.cache
